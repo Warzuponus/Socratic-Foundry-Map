@@ -40,40 +40,35 @@
     "dependencies": 3796,
     "curricula": 21,
     "curriculumStandards": 8721,
-    "topicStandardLinks": 12397,
+    "topicStandardLinks": 12566,
     "clusters": 177,
     "teachingResearch": 1790,
-    "archivedTeachingResearch": 127,
-    "curriculumAlignments": 5273
+    "curriculumAlignments": 5318
   },
   "files": {
     "topics.json": {
-      "bytes": 2799138,
-      "sha256": "f81676d305ecdaaff44e958747dc454c225debd431ecfd6a56c88ba0e12cf63e"
+      "bytes": 2894648,
+      "sha256": "509bdc47d36556450dd7f50ca1534b45689558ded1554b5a67ebbe49c18d0114"
     },
     "dependencies.json": {
-      "sha256": "feadbe9b81af289b4928b4c9bcc0981ef33d0f01d85d4155bd6d86bf0bfd8771",
-      "bytes": 825848
+      "bytes": 828254,
+      "sha256": "ab70527475da4630c3612b65c96fb854e0ee8e0463d649b2d3cb2a639ff8f11e"
     },
     "curriculum-standards.json": {
       "bytes": 2859477,
       "sha256": "ddbabe92f6e476231a24161907900b5a52a1f4ced57adabe2d98f753264b772b"
     },
     "clusters.json": {
-      "bytes": 59129,
-      "sha256": "4e112dd2fc3373666d9f33e7a0314798f282b67b650063ec5afeb69b7af5dbc3"
+      "bytes": 63554,
+      "sha256": "544a8dbfe6ae11cbc2731f2b9b82840e49ca8543f20b4ae81dd18d8df0d1d448"
     },
     "teaching-research.json": {
-      "bytes": 30515640,
-      "sha256": "831f49099007fd63886030e10e753684d646fb290c6f5e0a99a4cdf78d60585d"
-    },
-    "archived-teaching-research.json": {
-      "bytes": 2646920,
-      "sha256": "08ca6b1951ba6e8f0edc6c3b199682028258b25329ec213a75ccb4f1a3888ea2"
+      "bytes": 30524481,
+      "sha256": "23ac6b2ee04e1bf57c126a071b8e9707daa7cab8ed1c40e889a7073eef8ac029"
     },
     "curriculum-alignments.json": {
-      "bytes": 1793299,
-      "sha256": "e99899b1ea79a676e49959f4cb842aa843878c75134c67033a87c2916d211d42"
+      "bytes": 1807670,
+      "sha256": "5922fea0053fe928f78548b3df8cd1f2cbcf45195d168286b268006e1fcaf237"
     }
   },
   "excluded": [
@@ -83,7 +78,7 @@
   ],
   "teachingResearch": {
     "schemaVersion": 2,
-    "topicFileSha256": "f81676d305ecdaaff44e958747dc454c225debd431ecfd6a56c88ba0e12cf63e",
+    "topicFileSha256": "509bdc47d36556450dd7f50ca1534b45689558ded1554b5a67ebbe49c18d0114",
     "canonicalSchemaSha256": "a8e05a32309e4579efe71c777d25106fecd2390fc2108139f54f6a94198b8f9f",
     "digestContract": "authored-research-json-v1",
     "coverage": {
@@ -175,5 +170,10 @@
         "mt_w4_romchr01"
       ]
     }
+  },
+  "adaptation": {
+    "name": "Socratic Foundry Map — US adaptation",
+    "basedOn": "Marble Skill Taxonomy v1 (withmarbleapp/os-taxonomy @ d0e6832)",
+    "changes": "US spelling and vocabulary, dollars and cents, UK school years converted to US grades, gradeStart/gradeEnd added (preferring US alignment contexts), K–6 Common Core links and observable evidence criteria applied. See adaptation/us/."
   }
 }

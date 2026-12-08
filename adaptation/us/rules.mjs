@@ -39,6 +39,7 @@ export const phraseRules = [
   [/of a pound\b/g, 'of a dollar'],
   [/\bpence\b/g, 'cents'],
   [/£(\d[\d,]*(?:\.\d+)?)/g, '$$$1'],
+  [/(\d+\s*[x×]\s*)(\d+)p\b/g, '$1$2¢'],
   [/(?<![\w.£$])(\d+)p\b/g, '$1¢'],
   [/(\$\d+(?:\.\d+)?) notes?\b/g, '$1 bill'],
   [/\bper cent\b/g, 'percent'],
@@ -88,14 +89,16 @@ const g = (y) => (y - 1 === 0 ? 'K' : String(y - 1));
 const single = (y) => (y - 1 === 0 ? 'kindergarten' : `grade ${y - 1}`);
 
 export const yearRules = [
-  [/\bYears? (\d) and (\d)\b/g, (m, a, b) => `grades ${g(+a)} and ${g(+b)}`],
-  [/\bYears? (\d)\s*(?:-|–|to)\s*(\d)\b/g, (m, a, b) => `grades ${g(+a)}–${g(+b)}`],
-  [/\bY(\d)\s*-\s*Y?(\d)\b/g, (m, a, b) => `grades ${g(+a)}–${g(+b)}`],
-  [/\bYear (\d)\b/g, (m, a) => single(+a)],
+  [/\bYears? (\d{1,2}) and (\d{1,2})\b/g, (m, a, b) => (+a >= 1 && +a <= 13 && +b >= 1 && +b <= 13 ? `grades ${g(+a)} and ${g(+b)}` : m)],
+  [/\bYears? (\d{1,2})\s*(?:-|–|to)\s*(\d{1,2})\b/g, (m, a, b) => (+a >= 1 && +a <= 13 && +b >= 1 && +b <= 13 ? `grades ${g(+a)}–${g(+b)}` : m)],
+  [/\bY(\d{1,2})\s*-\s*Y?(\d{1,2})\b/g, (m, a, b) => (+a >= 1 && +a <= 13 && +b >= 1 && +b <= 13 ? `grades ${g(+a)}–${g(+b)}` : m)],
+  [/\bYear (\d{1,2})\b/g, (m, a) => (+a >= 1 && +a <= 13 ? single(+a) : m)],
   [/\bY(\d)\b/g, (m, a) => single(+a)],
-  [/\bKS1\b|\bKey [Ss]tage 1\b/g, 'grades K–1'],
-  [/\bKS2\b|\bKey [Ss]tage 2\b/g, 'grades 2–5'],
-  [/\bKS3\b|\bKey [Ss]tage 3\b/g, 'grades 6–8'],
+  [/\bKS1\b|\b[Kk]ey [Ss]tage 1\b/g, 'grades K–1'],
+  [/\bKS2\b|\b[Kk]ey [Ss]tage 2\b/g, 'grades 2–5'],
+  [/\bKS3\b|\b[Kk]ey [Ss]tage 3\b/g, 'grades 6–8'],
+  [/\bKS4\b|\b[Kk]ey [Ss]tage 4\b/g, 'grades 9–10'],
+  [/\bKS5\b|\b[Kk]ey [Ss]tage 5\b/g, 'grades 11–12'],
 ];
 
 // Topics a person should rewrite, not a script. Matched against all of a
@@ -109,6 +112,7 @@ export const reviewFlags = [
   [/24-hour/i, '24-hour clock is a UK requirement; US grades focus on a.m./p.m.'],
   [/Anglo-Saxon|Viking|Boudicca|Magna Carta|Norman|Tower of London|Roman Britain|Britain/i, 'English history focus; decide whether to keep, trim, or replace with US history'],
   [/\b(UK|England|London)\b/, 'UK example; consider a US example'],
+  [/\b(Australia|Australian|Torres Strait|Aboriginal|Ontario|Canada|Canadian|First Nations|Métis|Inuit)\b/, 'Australian or Canadian regional example; consider a US example or keep as global context'],
   [/Celsius/i, 'Celsius only; US grades also use Fahrenheit', 'Science'],
   [/centimet|kilomet|millimet|\bmetres?\b|\bmeters?\b|litres?|liters?/i, 'Metric only; Common Core grades 2–5 also expect customary units (inches, feet, pounds, gallons)', 'Mathematics', /inch|feet|foot|pound|gallon|ounce|yard|mile|quart|pint|cup/i],
 ];

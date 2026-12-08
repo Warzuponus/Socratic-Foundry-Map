@@ -109,6 +109,7 @@
       "ageRangeStart": 9,
       "ageRangeEnd": 10,
       "standards": [
+        "ccss-ela:SL.3.2",
         "ccss-ela:SL.4.2"
       ]
     },
@@ -141,6 +142,18 @@
       "ageRangeEnd": 10,
       "standards": [
         "uk-nc-2013:Ma5/2.2d"
+      ]
+    },
+    {
+      "topicId": "mt_-F_Lv_apzH",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 11,
+      "standards": [
+        "ccss-math:4.NBT.4",
+        "ccss-math:4.OA.3"
       ]
     },
     {
@@ -883,7 +896,8 @@
       "ageRangeStart": 9,
       "ageRangeEnd": 10,
       "standards": [
-        "ccss-math:4.NF.3"
+        "ccss-math:4.NF.3",
+        "ccss-math:4.NF.3.b"
       ]
     },
     {
@@ -1157,6 +1171,17 @@
       "ageRangeEnd": 10,
       "standards": [
         "uk-nc-2013:Ma5/2.3i"
+      ]
+    },
+    {
+      "topicId": "mt_0Wg5F97osg",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 11,
+      "standards": [
+        "ccss-math:4.OA.4"
       ]
     },
     {
@@ -1695,8 +1720,10 @@
         "ccss-ela:RI.6.9",
         "ccss-ela:RI.7.9",
         "ccss-ela:RI.8.9",
+        "ccss-ela:RL.6.9",
         "ccss-ela:RL.7.9",
-        "ccss-ela:RL.8.9"
+        "ccss-ela:RL.8.9",
+        "ccss-ela:W.6.9.a"
       ]
     },
     {
@@ -3963,6 +3990,17 @@
       ]
     },
     {
+      "topicId": "mt_4-vfMgmCVB",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 12,
+      "standards": [
+        "ccss-ela:L.6.1d"
+      ]
+    },
+    {
       "topicId": "mt_42QD6nYjiZ",
       "scope": "jurisdiction",
       "country": "US",
@@ -4615,6 +4653,17 @@
       "ageRangeEnd": 11,
       "standards": [
         "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-MATH-G5-LO02"
+      ]
+    },
+    {
+      "topicId": "mt_4K1dr204Hi",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 13,
+      "standards": [
+        "ccss-math:5.NF.3"
       ]
     },
     {
@@ -6303,7 +6352,9 @@
       "ageRangeStart": 8,
       "ageRangeEnd": 9,
       "standards": [
-        "ccss-ela:L.3.2g"
+        "ccss-ela:L.2.4e",
+        "ccss-ela:L.3.2g",
+        "ccss-ela:L.5.2e"
       ]
     },
     {
@@ -6772,6 +6823,8 @@
       "ageRangeStart": 8,
       "ageRangeEnd": 9,
       "standards": [
+        "ccss-math:2.MD.1",
+        "ccss-math:2.MD.5",
         "ccss-math:3.MD.2"
       ]
     },
@@ -8654,6 +8707,17 @@
       ]
     },
     {
+      "topicId": "mt_98c2qwEF7Q",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "standards": [
+        "ccss-math:2.NBT.1"
+      ]
+    },
+    {
       "topicId": "mt_99G6Msdzw-",
       "scope": "global",
       "ageRangeStart": 8,
@@ -8717,7 +8781,8 @@
       "ageRangeStart": 10,
       "ageRangeEnd": 11,
       "standards": [
-        "ccss-math:MP.2"
+        "ccss-math:MP.2",
+        "ccss-math:MP.4"
       ]
     },
     {
@@ -8755,6 +8820,19 @@
       "ageRangeEnd": 7,
       "standards": [
         "uk-nc-2013:Maths/Y2/NPV/3"
+      ]
+    },
+    {
+      "topicId": "mt_9L3NQqgqRd",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [
+        "ccss-math:1.NBT.2",
+        "ccss-math:2.MD.6",
+        "ccss-math:2.NBT.1"
       ]
     },
     {
@@ -9451,6 +9529,7 @@
       "ageRangeStart": 11,
       "ageRangeEnd": 14,
       "standards": [
+        "ccss-ela:W.6.10",
         "ccss-ela:W.6.4",
         "ccss-ela:W.7.4",
         "ccss-ela:W.8.4"
@@ -10045,7 +10124,8 @@
       "ageRangeStart": 8,
       "ageRangeEnd": 9,
       "standards": [
-        "ccss-math:3.MD.7.c"
+        "ccss-math:3.MD.7.c",
+        "ccss-math:3.OA.5"
       ]
     },
     {
@@ -10132,6 +10212,17 @@
       ]
     },
     {
+      "topicId": "mt_AR-K72OIIO",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 10,
+      "standards": [
+        "ccss-math:3.OA.5"
+      ]
+    },
+    {
       "topicId": "mt_ATYLKt0je-",
       "scope": "global",
       "ageRangeStart": 11,
@@ -10148,6 +10239,7 @@
       "ageRangeEnd": 14,
       "standards": [
         "ccss-math:6.RP.2",
+        "ccss-math:6.RP.3b",
         "ccss-math:MP.6"
       ]
     },
@@ -10320,6 +10412,7 @@
       "ageRangeStart": 10,
       "ageRangeEnd": 11,
       "standards": [
+        "ccss-math:5.NBT.1",
         "ccss-math:5.NBT.3",
         "ccss-math:5.NBT.3.a",
         "ccss-math:5.NBT.3.b"
@@ -11121,6 +11214,17 @@
       ]
     },
     {
+      "topicId": "mt_BFJ-ch_8QU",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [
+        "ccss-math:1.MD.1"
+      ]
+    },
+    {
       "topicId": "mt_BI6oGIO-xM",
       "scope": "global",
       "ageRangeStart": 5,
@@ -11176,6 +11280,11 @@
       "ageRangeEnd": 14,
       "standards": [
         "ccss-ela:W.6.3",
+        "ccss-ela:W.6.3.a",
+        "ccss-ela:W.6.3.b",
+        "ccss-ela:W.6.3.c",
+        "ccss-ela:W.6.3.d",
+        "ccss-ela:W.6.3.e",
         "ccss-ela:W.7.3",
         "ccss-ela:W.8.3",
         "ccss-ela:W.8.3.a",
@@ -11742,6 +11851,17 @@
       ]
     },
     {
+      "topicId": "mt_CDa5AVakLE",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 10,
+      "standards": [
+        "ccss-math:3.OA.8"
+      ]
+    },
+    {
       "topicId": "mt_CK2orHetl3",
       "scope": "global",
       "ageRangeStart": 5,
@@ -11785,7 +11905,8 @@
       "ageRangeStart": 9,
       "ageRangeEnd": 10,
       "standards": [
-        "ccss-math:MP.2"
+        "ccss-math:MP.2",
+        "ccss-math:MP.4"
       ]
     },
     {
@@ -11941,6 +12062,8 @@
       "ageRangeStart": 10,
       "ageRangeEnd": 11,
       "standards": [
+        "ccss-ela:CCSS.ELA-Literacy.SL.6.1",
+        "ccss-ela:CCSS.ELA-Literacy.SL.6.1d",
         "ccss-ela:SL.5.1.d"
       ]
     },
@@ -12470,6 +12593,7 @@
       "ageRangeStart": 6,
       "ageRangeEnd": 7,
       "standards": [
+        "ccss-math:1.OA.3",
         "ccss-math:MP.7"
       ]
     },
@@ -13164,6 +13288,7 @@
       "ageRangeStart": 6,
       "ageRangeEnd": 7,
       "standards": [
+        "ccss-math:1.OA.1",
         "ccss-math:MP.2"
       ]
     },
@@ -14496,6 +14621,7 @@
       "ageRangeStart": 11,
       "ageRangeEnd": 14,
       "standards": [
+        "ccss-math:6.RP.3",
         "ccss-math:6.RP.3a",
         "ccss-math:7.RP.2a",
         "ccss-math:7.RP.2d"
@@ -14840,6 +14966,18 @@
       ]
     },
     {
+      "topicId": "mt_G3sVFQNCme",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 11,
+      "standards": [
+        "ccss-math:4.NBT.3",
+        "ccss-math:4.OA.3"
+      ]
+    },
+    {
       "topicId": "mt_G4Fz9lw20-",
       "scope": "jurisdiction",
       "country": "CA",
@@ -15092,6 +15230,7 @@
       "standards": [
         "ccss-ela:RI.3.9",
         "ccss-ela:RI.K.9",
+        "ccss-ela:RL.2.9",
         "ccss-ela:RL.3.9",
         "ccss-ela:RL.K.9"
       ]
@@ -16967,6 +17106,7 @@
       "ageRangeStart": 11,
       "ageRangeEnd": 14,
       "standards": [
+        "ccss-ela:RI.6.3",
         "ccss-ela:RI.6.5",
         "ccss-ela:RI.7.5",
         "ccss-ela:RI.8.5",
@@ -17050,7 +17190,9 @@
       "ageRangeStart": 5,
       "ageRangeEnd": 6,
       "standards": [
-        "ccss-math:MP.2"
+        "ccss-math:K.OA.1",
+        "ccss-math:MP.2",
+        "ccss-math:MP.4"
       ]
     },
     {
@@ -17524,6 +17666,17 @@
       ]
     },
     {
+      "topicId": "mt_IzQvs7k_sE",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9,
+      "standards": [
+        "ccss-math:2.NBT.2"
+      ]
+    },
+    {
       "topicId": "mt_IzlVK0Eony",
       "scope": "jurisdiction",
       "country": "IN",
@@ -17581,6 +17734,17 @@
       "ageRangeEnd": 12,
       "standards": [],
       "ageOnly": true
+    },
+    {
+      "topicId": "mt_J339bO7qLe",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "standards": [
+        "ccss-math:6.RP.3c"
+      ]
     },
     {
       "topicId": "mt_J40cOn7VWn",
@@ -18661,6 +18825,17 @@
       ]
     },
     {
+      "topicId": "mt_KFKUR_gBg_",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "standards": [
+        "ccss-math:4.MD.3"
+      ]
+    },
+    {
       "topicId": "mt_KIG5FQI5fC",
       "scope": "jurisdiction",
       "country": "US",
@@ -19009,7 +19184,9 @@
       "ageRangeStart": 9,
       "ageRangeEnd": 10,
       "standards": [
-        "ccss-ela:RI.4.7"
+        "ccss-ela:CCSS.ELA-Literacy.SL.6.2",
+        "ccss-ela:RI.4.7",
+        "ccss-ela:RI.6.7"
       ]
     },
     {
@@ -19437,6 +19614,17 @@
       ]
     },
     {
+      "topicId": "mt_LBT-9jz7kR",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 11,
+      "standards": [
+        "ccss-math:4.G.1"
+      ]
+    },
+    {
       "topicId": "mt_LE7nFEwS12",
       "scope": "global",
       "ageRangeStart": 6,
@@ -19620,6 +19808,7 @@
       "ageRangeStart": 10,
       "ageRangeEnd": 11,
       "standards": [
+        "ccss-ela:CCSS.ELA-Literacy.SL.6.1c",
         "ccss-ela:SL.5.1.c"
       ]
     },
@@ -20145,6 +20334,17 @@
       "ageRangeEnd": 11,
       "standards": [
         "uk-nc-2013:Ma6/2.2g"
+      ]
+    },
+    {
+      "topicId": "mt_M1tnXqmYbn",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [
+        "ccss-math:5.NBT.7"
       ]
     },
     {
@@ -20923,6 +21123,17 @@
       "ageRangeEnd": 7,
       "standards": [
         "uk-nc-2013:Maths/Y2/GPS/2"
+      ]
+    },
+    {
+      "topicId": "mt_Mnodea7mG_",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 8,
+      "standards": [
+        "ccss-math:1.G.1"
       ]
     },
     {
@@ -22670,6 +22881,17 @@
       ]
     },
     {
+      "topicId": "mt_OkSJfrmFb_",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 8,
+      "standards": [
+        "ccss-math:1.NBT.5"
+      ]
+    },
+    {
       "topicId": "mt_OlhMP7ShFT",
       "scope": "jurisdiction",
       "country": "AU",
@@ -24109,6 +24331,8 @@
       "ageRangeStart": 5,
       "ageRangeEnd": 7,
       "standards": [
+        "ccss-ela:RF.1.2.b",
+        "ccss-ela:RF.1.2.c",
         "ccss-ela:RF.K.2.c",
         "ccss-ela:RF.K.2.d",
         "ccss-ela:RF.K.2.e"
@@ -24425,6 +24649,7 @@
       "ageRangeStart": 8,
       "ageRangeEnd": 9,
       "standards": [
+        "ccss-ela:RI.2.3",
         "ccss-ela:RI.3.2"
       ]
     },
@@ -24948,6 +25173,17 @@
       ]
     },
     {
+      "topicId": "mt_QU5R7Aajy9",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [
+        "ccss-math:5.NBT.4"
+      ]
+    },
+    {
       "topicId": "mt_QVUW4olzHP",
       "scope": "jurisdiction",
       "country": "AU",
@@ -25010,6 +25246,18 @@
       "standards": [
         "uk-nc-2013:Ma/KS2/Y3/AS/3",
         "uk-nc-2013:Ma/KS2/Y4/AS/2"
+      ]
+    },
+    {
+      "topicId": "mt_QaYfeVL-0C",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9,
+      "standards": [
+        "ccss-math:3.NBT.1",
+        "ccss-math:3.OA.8"
       ]
     },
     {
@@ -25127,6 +25375,7 @@
       "ageRangeStart": 11,
       "ageRangeEnd": 14,
       "standards": [
+        "ccss-ela:W.6.1.b",
         "ccss-ela:W.6.7",
         "ccss-ela:W.6.8",
         "ccss-ela:W.7.7",
@@ -25777,6 +26026,11 @@
       "ageRangeEnd": 14,
       "standards": [
         "ccss-ela:W.6.1",
+        "ccss-ela:W.6.1.a",
+        "ccss-ela:W.6.1.b",
+        "ccss-ela:W.6.1.c",
+        "ccss-ela:W.6.1.d",
+        "ccss-ela:W.6.1.e",
         "ccss-ela:W.7.1",
         "ccss-ela:W.8.1",
         "ccss-ela:W.8.1.a",
@@ -26463,6 +26717,17 @@
         "cbse-ctai-2026:IN-CBSE-CTAI-2026-G5-LO03",
         "cbse-ctai-2026:IN-CBSE-CTAI-2026-PREP-GOAL-CG-1",
         "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-MATH-G5-LO01"
+      ]
+    },
+    {
+      "topicId": "mt_RXnyhCRYXA",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [
+        "ccss-math:MP.1"
       ]
     },
     {
@@ -27271,7 +27536,8 @@
       "ageRangeEnd": 12,
       "standards": [
         "ccss-ela:L.6.1e",
-        "ccss-ela:L.6.3b"
+        "ccss-ela:L.6.3b",
+        "ccss-ela:W.6.2.e"
       ]
     },
     {
@@ -27977,6 +28243,17 @@
       ]
     },
     {
+      "topicId": "mt_SqhXQhAEUf",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [
+        "ccss-math:5.MD.1"
+      ]
+    },
+    {
       "topicId": "mt_SrmHaJXKrX",
       "scope": "global",
       "ageRangeStart": 5,
@@ -28024,6 +28301,7 @@
       "ageRangeStart": 8,
       "ageRangeEnd": 9,
       "standards": [
+        "ccss-math:2.NBT.7",
         "ccss-math:3.NBT.2"
       ]
     },
@@ -28382,6 +28660,7 @@
       "ageRangeStart": 6,
       "ageRangeEnd": 7,
       "standards": [
+        "ccss-math:1.OA.7",
         "ccss-math:MP.6"
       ]
     },
@@ -29867,7 +30146,13 @@
         "ccss-ela:RF.3.4",
         "ccss-ela:RF.3.4.a",
         "ccss-ela:RF.3.4.b",
-        "ccss-ela:RF.3.4.c"
+        "ccss-ela:RF.3.4.c",
+        "ccss-ela:RF.5.4.a",
+        "ccss-ela:RF.5.4.b",
+        "ccss-ela:RI.2.10",
+        "ccss-ela:RI.5.10",
+        "ccss-ela:RL.2.10",
+        "ccss-ela:RL.5.10"
       ]
     },
     {
@@ -30605,6 +30890,8 @@
       "ageRangeStart": 10,
       "ageRangeEnd": 11,
       "standards": [
+        "ccss-ela:CCSS.ELA-Literacy.SL.6.5",
+        "ccss-ela:SL.4.5",
         "ccss-ela:SL.5.5"
       ]
     },
@@ -30640,6 +30927,7 @@
       "ageRangeStart": 8,
       "ageRangeEnd": 11,
       "standards": [
+        "ccss-math:4.NF.6",
         "ccss-math:5.NBT.3.a",
         "ccss-math:MP.6"
       ]
@@ -31097,6 +31385,17 @@
       ]
     },
     {
+      "topicId": "mt_WXW0hjNhph",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 3,
+      "ageRangeEnd": 7,
+      "standards": [
+        "ccss-math:MP.7"
+      ]
+    },
+    {
       "topicId": "mt_WZnwITSWr8",
       "scope": "jurisdiction",
       "country": "GB",
@@ -31116,6 +31415,8 @@
         "ccss-ela:L.6.4",
         "ccss-ela:L.6.4a",
         "ccss-ela:L.6.4b",
+        "ccss-ela:L.6.4c",
+        "ccss-ela:L.6.4d",
         "ccss-ela:L.7.4",
         "ccss-ela:L.7.4a",
         "ccss-ela:L.7.4b",
@@ -32091,6 +32392,18 @@
       "ageOnly": true
     },
     {
+      "topicId": "mt_X5cypSGoGU",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "standards": [
+        "ccss-math:6.EE.1",
+        "ccss-math:6.EE.2c"
+      ]
+    },
+    {
       "topicId": "mt_X5fdB4haHf",
       "scope": "global",
       "ageRangeStart": 5,
@@ -32896,6 +33209,17 @@
       "ageRangeEnd": 8,
       "standards": [
         "uk-nc-2013:Ma/KS2/Y3/AS/4"
+      ]
+    },
+    {
+      "topicId": "mt_XuHmIn2xje",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 10,
+      "standards": [
+        "ccss-math:2.NBT.7"
       ]
     },
     {
@@ -34046,6 +34370,17 @@
       ]
     },
     {
+      "topicId": "mt_ZBMcX2oRor",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 5,
+      "ageRangeEnd": 9,
+      "standards": [
+        "ccss-ela:SL.K.5"
+      ]
+    },
+    {
       "topicId": "mt_ZFwPZaDJ0_",
       "scope": "jurisdiction",
       "country": "AU",
@@ -34564,6 +34899,7 @@
       "ageRangeStart": 6,
       "ageRangeEnd": 9,
       "standards": [
+        "ccss-ela:L.2.4e",
         "ccss-ela:RI.1.2",
         "ccss-ela:RI.1.5",
         "ccss-ela:RI.3.5"
@@ -35294,6 +35630,7 @@
       "ageRangeStart": 5,
       "ageRangeEnd": 6,
       "standards": [
+        "ccss-ela:RF.1.2.b",
         "ccss-ela:RF.K.3",
         "ccss-ela:RF.K.3.d"
       ]
@@ -35853,6 +36190,8 @@
       "ageRangeStart": 7,
       "ageRangeEnd": 8,
       "standards": [
+        "ccss-math:1.NBT.4",
+        "ccss-math:1.OA.6",
         "ccss-math:2.OA.2"
       ]
     },
@@ -36074,6 +36413,7 @@
       "ageRangeEnd": 7,
       "standards": [
         "ccss-ela:RI.1.2",
+        "ccss-ela:RI.1.3",
         "ccss-ela:RI.1.8",
         "ccss-ela:RI.K.2",
         "ccss-ela:RI.K.3"
@@ -36412,6 +36752,7 @@
       "ageRangeStart": 8,
       "ageRangeEnd": 9,
       "standards": [
+        "ccss-math:3.OA.9",
         "ccss-math:MP.8"
       ]
     },
@@ -36867,6 +37208,17 @@
       "ageRangeEnd": 11,
       "standards": [
         "uk-nc-2013:Ma6/2.3a"
+      ]
+    },
+    {
+      "topicId": "mt_b7T-CjOYUR",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 13,
+      "standards": [
+        "ccss-math:5.NF.1"
       ]
     },
     {
@@ -37536,6 +37888,18 @@
       ]
     },
     {
+      "topicId": "mt_c29FaCTNsx",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 5,
+      "ageRangeEnd": 8,
+      "standards": [
+        "ccss-math:1.MD.4",
+        "ccss-math:2.MD.10"
+      ]
+    },
+    {
       "topicId": "mt_cChv2j_-Da",
       "scope": "jurisdiction",
       "country": "AU",
@@ -37621,6 +37985,7 @@
       "ageRangeStart": 7,
       "ageRangeEnd": 8,
       "standards": [
+        "ccss-math:1.NBT.4",
         "ccss-math:2.NBT.5"
       ]
     },
@@ -37725,6 +38090,17 @@
       "ageRangeEnd": 9,
       "standards": [
         "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-MATH-G4-LO02"
+      ]
+    },
+    {
+      "topicId": "mt_cFltwUQi-d",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [
+        "ccss-math:1.G.3"
       ]
     },
     {
@@ -39182,7 +39558,8 @@
         "ccss-ela:RI.8.1",
         "ccss-ela:RL.6.1",
         "ccss-ela:RL.7.1",
-        "ccss-ela:RL.8.1"
+        "ccss-ela:RL.8.1",
+        "ccss-ela:W.6.9"
       ]
     },
     {
@@ -39543,6 +39920,17 @@
       "standards": [
         "uk-nc-2013:KS3.Maths.Geo.5",
         "uk-nc-2013:KS3.Maths.Geo.6"
+      ]
+    },
+    {
+      "topicId": "mt_e4V6hvcuEJ",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [
+        "ccss-math:MP.6"
       ]
     },
     {
@@ -40718,6 +41106,9 @@
       "ageRangeStart": 5,
       "ageRangeEnd": 6,
       "standards": [
+        "ccss-ela:SL.1.1.c",
+        "ccss-ela:SL.2.1.c",
+        "ccss-ela:SL.3.1.c",
         "ccss-ela:SL.K.3"
       ]
     },
@@ -40886,6 +41277,17 @@
       "ageRangeEnd": 11,
       "standards": [
         "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-PREP-MATH-COMP-C-2.1"
+      ]
+    },
+    {
+      "topicId": "mt_fEuoBYw6bU",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 8,
+      "standards": [
+        "ccss-math:1.G.1"
       ]
     },
     {
@@ -41102,6 +41504,7 @@
       "ageRangeStart": 5,
       "ageRangeEnd": 6,
       "standards": [
+        "ccss-math:K.OA.1",
         "ccss-math:MP.4"
       ]
     },
@@ -41303,6 +41706,7 @@
       "ageRangeStart": 6,
       "ageRangeEnd": 7,
       "standards": [
+        "ccss-math:1.OA.6",
         "ccss-math:MP.8"
       ]
     },
@@ -41909,7 +42313,8 @@
       "standards": [
         "ccss-ela:RI.6.8",
         "ccss-ela:RI.7.8",
-        "ccss-ela:RI.8.8"
+        "ccss-ela:RI.8.8",
+        "ccss-ela:W.6.9.b"
       ]
     },
     {
@@ -42833,6 +43238,17 @@
       ]
     },
     {
+      "topicId": "mt_hBZwbst0ow",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 13,
+      "standards": [
+        "ccss-math:5.OA.3"
+      ]
+    },
+    {
       "topicId": "mt_hCVPYlF-7Y",
       "scope": "jurisdiction",
       "country": "CA",
@@ -43627,6 +44043,7 @@
       "ageRangeStart": 8,
       "ageRangeEnd": 9,
       "standards": [
+        "ccss-ela:W.1.2",
         "ccss-ela:W.3.2",
         "ccss-ela:W.3.2a",
         "ccss-ela:W.3.2b",
@@ -44310,6 +44727,8 @@
       "ageRangeStart": 7,
       "ageRangeEnd": 8,
       "standards": [
+        "ccss-math:2.MD.8",
+        "ccss-math:2.MD.9",
         "ccss-math:MP.4"
       ]
     },
@@ -44554,6 +44973,17 @@
       ]
     },
     {
+      "topicId": "mt_ilPrU0cbtT",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [
+        "ccss-math:MP.1"
+      ]
+    },
+    {
       "topicId": "mt_iodbOOmEQs",
       "scope": "jurisdiction",
       "country": "AU",
@@ -44571,6 +45001,7 @@
       "ageRangeStart": 9,
       "ageRangeEnd": 10,
       "standards": [
+        "ccss-ela:CCSS.ELA-Literacy.SL.6.3",
         "ccss-ela:SL.4.3"
       ]
     },
@@ -45257,6 +45688,17 @@
       ]
     },
     {
+      "topicId": "mt_jHgRQ4hR0g",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 13,
+      "standards": [
+        "ccss-math:5.OA.1"
+      ]
+    },
+    {
       "topicId": "mt_jIcgbCmziD",
       "scope": "jurisdiction",
       "country": "AU",
@@ -45708,6 +46150,18 @@
       "ageRangeEnd": 7,
       "standards": [
         "uk-nc-2013:Maths/Y2/NPV/6"
+      ]
+    },
+    {
+      "topicId": "mt_kJGCjnuelW",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [
+        "ccss-math:1.NBT.2",
+        "ccss-math:1.NBT.4"
       ]
     },
     {
@@ -46431,6 +46885,9 @@
       "ageRangeStart": 5,
       "ageRangeEnd": 6,
       "standards": [
+        "ccss-math:K.CC.6",
+        "ccss-math:K.G.1",
+        "ccss-math:K.G.4",
         "ccss-math:MP.6"
       ]
     },
@@ -46945,7 +47402,8 @@
       "ageRangeStart": 6,
       "ageRangeEnd": 7,
       "standards": [
-        "ccss-math:1.OA.6"
+        "ccss-math:1.OA.6",
+        "ccss-math:K.OA.2"
       ]
     },
     {
@@ -47393,6 +47851,7 @@
       "ageRangeStart": 5,
       "ageRangeEnd": 6,
       "standards": [
+        "ccss-ela:SL.5.1.b",
         "ccss-ela:SL.K.1.a"
       ]
     },
@@ -47876,6 +48335,7 @@
       "standards": [
         "ccss-ela:RI.3.10",
         "ccss-ela:RL.3.10",
+        "ccss-ela:SL.2.2",
         "ccss-ela:SL.K.2"
       ]
     },
@@ -47938,6 +48398,7 @@
       "ageRangeStart": 7,
       "ageRangeEnd": 8,
       "standards": [
+        "ccss-math:2.MD.1",
         "ccss-math:MP.5"
       ]
     },
@@ -48177,6 +48638,7 @@
       "ageRangeStart": 9,
       "ageRangeEnd": 10,
       "standards": [
+        "ccss-math:3.NBT.2",
         "ccss-math:4.NBT.4"
       ]
     },
@@ -49238,7 +49700,9 @@
       "ageRangeStart": 5,
       "ageRangeEnd": 9,
       "standards": [
+        "ccss-ela:W.1.6",
         "ccss-ela:W.3.6",
+        "ccss-ela:W.6.6",
         "ccss-ela:W.K.6"
       ]
     },
@@ -49272,6 +49736,17 @@
       "ageRangeEnd": 9,
       "standards": [
         "uk-nc-2013:Ma/KS2/Y4/MD/3"
+      ]
+    },
+    {
+      "topicId": "mt_nZkL5-XjRX",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 10,
+      "standards": [
+        "ccss-math:3.OA.5"
       ]
     },
     {
@@ -49946,6 +50421,18 @@
       ]
     },
     {
+      "topicId": "mt_oDU_8zMZjp",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9,
+      "standards": [
+        "ccss-math:2.NBT.7",
+        "ccss-math:2.NBT.8"
+      ]
+    },
+    {
       "topicId": "mt_oH1XC8aQYn",
       "scope": "global",
       "ageRangeStart": 7,
@@ -50262,6 +50749,17 @@
       ]
     },
     {
+      "topicId": "mt_o_p-3tCxiM",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 11,
+      "standards": [
+        "ccss-math:4.NF.3.c"
+      ]
+    },
+    {
       "topicId": "mt_oajUvqAiBJ",
       "scope": "global",
       "ageRangeStart": 7,
@@ -50386,7 +50884,8 @@
       "ageRangeStart": 5,
       "ageRangeEnd": 6,
       "standards": [
-        "ccss-ela:L.K.2"
+        "ccss-ela:L.K.2",
+        "ccss-ela:RF.K.1.c"
       ]
     },
     {
@@ -50769,6 +51268,17 @@
       "ageRangeEnd": 6,
       "standards": [
         "uk-nc-2013:Maths/Y1/NPV/4"
+      ]
+    },
+    {
+      "topicId": "mt_pAcaehday5",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 4,
+      "ageRangeEnd": 7,
+      "standards": [
+        "ccss-math:K.CC.5"
       ]
     },
     {
@@ -51209,6 +51719,7 @@
       "ageRangeEnd": 9,
       "standards": [
         "ccss-ela:L.3.2a",
+        "ccss-ela:W.2.5",
         "ccss-ela:W.3.5"
       ]
     },
@@ -51296,7 +51807,10 @@
       "ageRangeStart": 8,
       "ageRangeEnd": 9,
       "standards": [
-        "ccss-math:3.NBT.3"
+        "ccss-math:3.NBT.3",
+        "ccss-math:3.OA.5",
+        "ccss-math:4.NBT.5",
+        "ccss-math:4.NBT.6"
       ]
     },
     {
@@ -51516,6 +52030,7 @@
       "ageRangeStart": 7,
       "ageRangeEnd": 8,
       "standards": [
+        "ccss-math:2.NBT.9",
         "ccss-math:MP.3"
       ]
     },
@@ -51868,6 +52383,7 @@
       "ageRangeStart": 9,
       "ageRangeEnd": 10,
       "standards": [
+        "ccss-math:4.MD.5",
         "ccss-math:4.MD.5.a",
         "ccss-math:4.MD.5.b"
       ]
@@ -52587,6 +53103,7 @@
       "ageRangeStart": 10,
       "ageRangeEnd": 11,
       "standards": [
+        "ccss-math:5.NF.7",
         "ccss-math:5.NF.7.c"
       ]
     },
@@ -53358,7 +53875,10 @@
       "ageRangeStart": 6,
       "ageRangeEnd": 7,
       "standards": [
-        "ccss-math:1.OA.6"
+        "ccss-math:1.OA.6",
+        "ccss-math:K.OA.3",
+        "ccss-math:K.OA.4",
+        "ccss-math:K.OA.5"
       ]
     },
     {
@@ -53445,6 +53965,17 @@
       "ageRangeEnd": 7,
       "standards": [
         "uk-nc-2013:Maths/Y2/GPS/1"
+      ]
+    },
+    {
+      "topicId": "mt_sBcRdUfAzV",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 8,
+      "standards": [
+        "ccss-math:1.G.1"
       ]
     },
     {
@@ -54277,6 +54808,17 @@
         "uk-nc-2013:Eng.SL.10",
         "uk-nc-2013:Eng.SL.11",
         "uk-nc-2013:Eng.SL.12"
+      ]
+    },
+    {
+      "topicId": "mt_sXRHr7tfS5",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9,
+      "standards": [
+        "ccss-ela:SL.2.1.b"
       ]
     },
     {
@@ -55262,6 +55804,8 @@
       "ageRangeStart": 11,
       "ageRangeEnd": 14,
       "standards": [
+        "ccss-ela:W.6.2.c",
+        "ccss-ela:W.6.3.c",
         "ccss-ela:W.8.2.c",
         "ccss-ela:W.8.3.c"
       ]
@@ -55714,6 +56258,7 @@
       "ageRangeStart": 11,
       "ageRangeEnd": 12,
       "standards": [
+        "ccss-math:6.NS.6c",
         "ccss-math:6.NS.7",
         "ccss-math:6.NS.7a",
         "ccss-math:6.NS.7b"
@@ -55769,6 +56314,7 @@
       "ageRangeStart": 5,
       "ageRangeEnd": 6,
       "standards": [
+        "ccss-math:K.NBT.1",
         "ccss-math:MP.7"
       ]
     },
@@ -55818,6 +56364,7 @@
       "ageRangeStart": 6,
       "ageRangeEnd": 7,
       "standards": [
+        "ccss-ela:L.1.1b",
         "ccss-ela:L.1.2a"
       ]
     },
@@ -57217,6 +57764,17 @@
       ]
     },
     {
+      "topicId": "mt_vJUa62bxeR",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9,
+      "standards": [
+        "ccss-math:2.G.1"
+      ]
+    },
+    {
       "topicId": "mt_vKcxX6iNOA",
       "scope": "global",
       "ageRangeStart": 6,
@@ -57232,6 +57790,7 @@
       "ageRangeStart": 6,
       "ageRangeEnd": 9,
       "standards": [
+        "ccss-math:3.NF.1",
         "ccss-math:MP.6"
       ]
     },
@@ -58414,6 +58973,7 @@
       "ageRangeEnd": 14,
       "standards": [
         "ccss-ela:RI.6.2",
+        "ccss-ela:RI.6.3",
         "ccss-ela:RI.7.2",
         "ccss-ela:RI.8.2",
         "ccss-ela:RL.6.2",
@@ -58594,6 +59154,18 @@
       "ageRangeEnd": 11,
       "standards": [
         "uk-nc-2013:Ma6/2.3g"
+      ]
+    },
+    {
+      "topicId": "mt_wPgpMJ0-PA",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 11,
+      "standards": [
+        "ccss-math:4.NBT.1",
+        "ccss-math:5.NBT.2"
       ]
     },
     {
@@ -59160,6 +59732,11 @@
       "ageRangeStart": 5,
       "ageRangeEnd": 6,
       "standards": [
+        "ccss-ela:SL.1.1",
+        "ccss-ela:SL.2.1",
+        "ccss-ela:SL.3.1",
+        "ccss-ela:SL.3.1.c",
+        "ccss-ela:SL.K.1",
         "ccss-ela:SL.K.1.b"
       ]
     },
@@ -59479,7 +60056,8 @@
       "ageRangeStart": 6,
       "ageRangeEnd": 7,
       "standards": [
-        "ccss-math:1.NBT.1"
+        "ccss-math:1.NBT.1",
+        "ccss-math:K.CC.3"
       ]
     },
     {
@@ -59583,6 +60161,18 @@
       "ageRangeEnd": 10,
       "standards": [
         "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-MATH-G5-LO01"
+      ]
+    },
+    {
+      "topicId": "mt_xMt1TLTs--",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "standards": [
+        "ccss-math:4.NBT.2",
+        "ccss-math:4.NBT.3"
       ]
     },
     {
@@ -59721,7 +60311,8 @@
       "ageRangeEnd": 11,
       "standards": [
         "ccss-ela:L.4.4b",
-        "ccss-ela:L.5.4b"
+        "ccss-ela:L.5.4b",
+        "ccss-ela:RF.5.3.a"
       ]
     },
     {
@@ -61243,6 +61834,7 @@
       "ageRangeStart": 8,
       "ageRangeEnd": 9,
       "standards": [
+        "ccss-ela:CCSS.ELA-Literacy.SL.6.1a",
         "ccss-ela:SL.3.1.a",
         "ccss-ela:SL.3.1.d"
       ]
@@ -61290,6 +61882,18 @@
       "ageRangeEnd": 14,
       "standards": [],
       "ageOnly": true
+    },
+    {
+      "topicId": "mt_z07UNAIsNc",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 14,
+      "standards": [
+        "ccss-ela:CCSS.ELA-Literacy.SL.6.4",
+        "ccss-ela:CCSS.ELA-Literacy.SL.6.6"
+      ]
     },
     {
       "topicId": "mt_z5iwdZyeDr",
@@ -61426,6 +62030,10 @@
       "ageRangeEnd": 14,
       "standards": [
         "ccss-ela:W.6.2",
+        "ccss-ela:W.6.2.a",
+        "ccss-ela:W.6.2.b",
+        "ccss-ela:W.6.2.d",
+        "ccss-ela:W.6.2.f",
         "ccss-ela:W.7.2",
         "ccss-ela:W.8.2",
         "ccss-ela:W.8.2.a",
@@ -61887,6 +62495,17 @@
       "ageRangeEnd": 11,
       "standards": [
         "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-EVS-G5-LO08"
+      ]
+    },
+    {
+      "topicId": "mt_zd0YkB3xNj",
+      "scope": "jurisdiction",
+      "country": "US",
+      "region": "Common Core",
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7,
+      "standards": [
+        "ccss-math:K.MD.2"
       ]
     },
     {

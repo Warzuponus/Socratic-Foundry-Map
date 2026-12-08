@@ -1,8 +1,8 @@
 # Socratic Foundry Map
 
-A graph of what children learn, adapted for US homeschooling: 1,590 micro-topics, 3,221 prerequisite links, US spelling and vocabulary, and US grade levels on every topic. It is the open skill-map layer of the Socratic Foundry homeschool platform; lessons, practice items, semester plans and learner data live elsewhere.
+A graph of what children learn, adapted for US homeschooling: 1,810 micro-topics across 12 subjects, 3,796 prerequisite links, 1,790 US-localized teaching-research records, US spelling and vocabulary, and US grade levels on every topic. It is the open skill-map layer of the Socratic Foundry homeschool platform; lessons, practice items, semester plans and learner data live elsewhere.
 
-This is an adaptation of the [Marble Skill Taxonomy v1](https://github.com/withmarbleapp/os-taxonomy) (commit `96a7933`). The first commit on `main` is Marble's data unchanged, so every change is visible in git history.
+This is an adaptation of the [Marble Skill Taxonomy v1](https://github.com/withmarbleapp/os-taxonomy) (synced to commit `d0e6832`, post-Wave 5 audit). Raw upstream snapshots are committed unchanged before US adaptation commits, so every change is visible in git history.
 
 > Contains the Marble Skill Taxonomy (v1) · © Generative Spark, Inc. (Marble) · https://withmarble.com · licensed under ODbL 1.0 (database) and CC BY-SA 4.0 (content). Modifications © Socratic Foundry contributors, released under the same licenses.
 
@@ -10,33 +10,34 @@ This is an adaptation of the [Marble Skill Taxonomy v1](https://github.com/withm
 
 | Change | Where |
 | --- | --- |
-| UK spelling to US (recognize, color, meter, analyze, modeling, …) | `adaptation/us/spelling.json` |
+| UK spelling to US (325 terms: recognize, color, meter, analyze, modeling, …) | `adaptation/us/spelling.json` |
 | UK vocabulary to US (period, quotation marks, parentheses, flashlight, cookies, students, counterclockwise, customary units, …) | `adaptation/us/rules.mjs` |
 | Pounds and pence to dollars and cents; UK coin topics rewritten for pennies, nickels, dimes and quarters | `adaptation/us/rules.mjs` |
-| UK school years and key stages to US grades (Year 3 → grade 2, KS2 → grades 2–5) | `adaptation/us/rules.mjs` |
-| `gradeStart` / `gradeEnd` on every topic and `gradeStart` on every cluster (PK–12) | `data/topics.json`, `data/clusters.json`, `schema/` |
-| 262 new Common Core math links for K–6 topics (every K–5 math standard now has at least one topic), with alignment and a note per link | `adaptation/us/links/ccss-math.json` |
-| 130 new Common Core ELA links for K–6 English topics (every K–6 RF, RL, RI, W, SL and L standard except W.5.10 now has at least one topic), with alignment, notes, and the six standards left unlinked and why | `adaptation/us/links/ccss-ela.json` |
-| Research citations in the `evidence` of 29 topics (English, History, Learning to Learn, Personal & Social Development, Science) replaced with observable, child-level criteria; original citations kept | `adaptation/us/evidence-rewrites.json` |
-| Every changed text field, before and after | `adaptation/us/changes.csv` |
-| Topics that still need a human rewrite (UK spelling rules, English history, metric-only measurement) | `adaptation/us/review-needed.md` |
+| UK school years and key stages to US grades (Year 3 → grade 2, KS2 → grades 2–5, KS4–5 → grades 9–12) | `adaptation/us/rules.mjs` |
+| `gradeStart` / `gradeEnd` on every topic and `gradeStart` on every cluster (PK–12), preferring US alignment contexts | `data/topics.json`, `data/clusters.json`, `schema/` |
+| US localization across `topics.json` (including `progression[]` bands), `dependencies.json`, `clusters.json`, and `teaching-research.json` (learner-facing prose; `sources` and `reviewNotes` preserved) | `scripts/americanize.mjs` |
+| Reviewed Common Core math links for K–6 topics (232 of 234 K–6 CCSS-M standards covered; 309 of 503 overall), mirrored into `curriculum-alignments.json` | `adaptation/us/links/ccss-math.json` |
+| Reviewed Common Core ELA links for K–6 English topics (528 of 565 K–6 CCSS ELA standards covered; 613 of 1,028 overall), mirrored into `curriculum-alignments.json` | `adaptation/us/links/ccss-ela.json` |
+| Research citations in the `evidence` of 22 topics replaced with observable, child-level criteria (7 others fixed upstream); original citations kept | `adaptation/us/evidence-rewrites.json` |
+| Every changed skill-map text field, before and after | `adaptation/us/changes.csv` |
+| Topics that still need a human rewrite (UK spelling rules, English history, Australian/Canadian regional examples, metric-only measurement) | `adaptation/us/review-needed.md` |
 
-`curriculum-standards.json` is untouched: the UK, Common Core and other standards are shown as their publishers wrote them.
+`curriculum-standards.json` is untouched: the UK, Common Core, NGSS, ACARA, Ontario, NCERT and other standards are shown as their publishers wrote them.
 
 ### How grades are assigned
 
-UK ages map to US grades with age 5 as kindergarten. A topic for ages 7–9 becomes grades 2–3. The range is then widened to include the grade of any Common Core or NGSS standard the topic links to. 1,470 of 1,590 topics start between pre-K and grade 6.
+When a topic has US jurisdiction age contexts in `data/curriculum-alignments.json` (`scope: "jurisdiction", country: "US"`), those age bounds are used first; otherwise the topic's age range is mapped with age 5 as kindergarten (e.g., ages 7–9 becomes grades 2–3). The range is then widened to include the grade of any Common Core or NGSS K–5 standard the topic links to. 1,664 of 1,810 topics start between pre-K and grade 6.
 
 ## Re-running the conversion
 
 ```bash
-node scripts/americanize.mjs              # rewrites data/*.json, changes.csv, review-needed.md
-node scripts/apply-standard-links.mjs     # adds the links in adaptation/us/links/ to topics.json, widens grades to match
+node scripts/americanize.mjs              # rewrites data/*.json (incl. teaching-research.json), changes.csv, review-needed.md
+node scripts/apply-standard-links.mjs     # adds adaptation/us/links/ to topics.json & curriculum-alignments.json, widens grades
 node scripts/apply-evidence-rewrites.mjs  # replaces citation-style evidence lines with observable criteria
-node scripts/validate.mjs                 # structure, references, grades, checksums
+node scripts/validate.mjs                 # structure, DAG acyclicity, 0 backwards hard edges, references, grades, checksums
 ```
 
-The conversion is safe to re-run: its rules only match UK forms, so a second run changes nothing. To change a conversion, edit `adaptation/us/rules.mjs` or `spelling.json`, restore `data/` from the first commit (`git checkout $(git rev-list --max-parents=0 HEAD) -- data`), and re-run.
+The conversion is strictly idempotent: re-running the chain produces zero diff. To change a conversion, edit `adaptation/us/rules.mjs` or `spelling.json`, restore `data/` from the upstream snapshot commit (`f1c7d18`), and re-run.
 
 ## License
 
@@ -46,7 +47,7 @@ Same as upstream; see [the upstream license section](#license-1) below. In short
 
 An open, structured taxonomy of **what children learn** across the primary/elementary years — decomposed into fine-grained "micro-topics", wired into a prerequisite graph, and aligned to national curriculum standards. Produced by [Marble](https://withmarble.com).
 
-> **Version:** `v1` · **Topics:** 1,590 · **Prerequisite edges:** 3,221 · **Subjects:** 8
+> **Version:** `v1` (upstream `@ d0e6832`) · **Topics:** 1,810 · **Prerequisite edges:** 3,796 · **Subjects:** 12 · **Teaching research:** 1,790 records
 
 ### See it
 
@@ -59,23 +60,28 @@ Every dot is a micro-topic, colored by subject; height is age; each thread is a 
 
 Most curriculum data is either a flat list of standards or locked inside a product. This dataset is a **connected graph of learning**:
 
-- **1,590 micro-topics** — a single, teachable idea (e.g. *"Building sentences"*, *"Apparent brightness of stars"*), each with a plain-language description, mastery **evidence** criteria, a type (conceptual / procedural / representational / language / meta), a subject + domain, and an approximate age range.
-- **3,221 prerequisite dependencies** — a directed acyclic graph: *"topic X depends on prerequisite Y"*, each edge tagged `hard`/`soft` and carrying a one-line **reason**.
-- **Curriculum alignment** — each micro-topic links to the standards it was distilled from (NGSS, Common Core, the UK National Curriculum, and more).
-- **Domain clusters** — 183 parent-friendly one-paragraph summaries per (subject, domain, age band).
+- **1,810 micro-topics** — a single, teachable idea (e.g. *"Building sentences"*, *"Apparent brightness of stars"*), each with a plain-language description, mastery **evidence** criteria, a type (conceptual / procedural / representational / language / meta), a subject + domain, US grade band (`gradeStart`/`gradeEnd`), approximate age range, and optional multi-stage `progression` bands.
+- **3,796 prerequisite dependencies** — a directed acyclic graph with zero backwards hard edges: *"topic X depends on prerequisite Y"*, each edge tagged `hard`/`soft` and carrying a one-line **reason**.
+- **Curriculum alignment** — 21 curricula / 8,721 standards with 12,566 topic→standard links and 5,318 scoped jurisdiction/framework alignment contexts (`data/curriculum-alignments.json`).
+- **Teaching research** — 1,790 topic records (98.9% coverage) with pedagogy, misconceptions, portable hands-on activities, diagnostic prompts, error patterns, and sources (`data/teaching-research.json`).
+- **Domain clusters** — 177 parent-friendly one-paragraph summaries per (subject, domain, age band).
 
 #### Subjects
 
 | Subject | Topics |
 |---|---:|
-| Science | 547 |
-| Mathematics | 503 |
-| English | 286 |
-| History | 90 |
-| Personal & Social Development | 88 |
-| Life Skills | 37 |
-| Computing | 21 |
-| Learning to Learn | 18 |
+| Science | 560 |
+| Mathematics | 514 |
+| English | 327 |
+| History | 122 |
+| Personal & Social Development | 121 |
+| Computing | 52 |
+| Life Skills | 48 |
+| Geography | 34 |
+| Learning to Learn | 20 |
+| Art & Design | 4 |
+| Performing Arts | 4 |
+| Français | 4 |
 
 ### Files
 
@@ -85,9 +91,11 @@ All data lives in [`data/`](data/) as UTF-8 JSON. See [`schema/`](schema/) for J
 |---|---|
 | [`data/topics.json`](data/topics.json) | The micro-topics (graph **nodes**). |
 | [`data/dependencies.json`](data/dependencies.json) | Prerequisite **edges** (`topicId` depends on `prerequisiteId`). |
-| [`data/curriculum-standards.json`](data/curriculum-standards.json) | The source curriculum standards, grouped by curriculum. |
+| [`data/curriculum-standards.json`](data/curriculum-standards.json) | The 21 source curriculum standard catalogues, grouped by curriculum. |
+| [`data/curriculum-alignments.json`](data/curriculum-alignments.json) | 5,318 scoped jurisdiction/framework alignment contexts (source of flat topic standards and US age ranges). |
+| [`data/teaching-research.json`](data/teaching-research.json) | 1,790 US-localized teaching-research records joined by `topicId` (pedagogy, misconceptions, activities, diagnostics, sources). |
 | [`data/clusters.json`](data/clusters.json) | Parent-friendly domain summaries. |
-| [`data/manifest.json`](data/manifest.json) | Counts, per-subject breakdown, per-file checksums. |
+| [`data/manifest.json`](data/manifest.json) | Counts, per-subject breakdown, per-file byte sizes and SHA-256 checksums. |
 
 #### A topic
 

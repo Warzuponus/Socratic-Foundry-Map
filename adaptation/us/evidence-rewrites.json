@@ -5,7 +5,7 @@
   "rewrites": [
     {
       "topicId": "mt_QB4qIGJIIj",
-      "name": "Author's word choices",
+      "name": "Authorial Choices & Reader Effect",
       "before": [
         "authorial awareness research",
         "Understanding Author's Purpose (Firkins)",
@@ -97,45 +97,6 @@
       ]
     },
     {
-      "topicId": "mt_wWlZoLQBR6",
-      "name": "Checking Sources Against Each Other",
-      "before": [
-        "Wineburg corroboration heuristic",
-        "Historical Thinking in the Elementary Years (ERIC)"
-      ],
-      "after": [
-        "Compare two sources about the same event and list facts they agree on and facts they disagree on",
-        "Explain why checking more than one source gives a better picture than trusting just one",
-        "Suggest a reason two sources might disagree and what other evidence could settle it"
-      ]
-    },
-    {
-      "topicId": "mt_2GDBmKCJxs",
-      "name": "Different Accounts of the Same Event",
-      "before": [
-        "Wineburg corroboration heuristic",
-        "Initiating Historical Thinking in Elementary Schools"
-      ],
-      "after": [
-        "Retell two different accounts of the same event and say how they differ",
-        "Explain that two people can both be honest and still describe an event differently",
-        "Suggest a reason two accounts differ (e.g., where each person was or what they cared about)"
-      ]
-    },
-    {
-      "topicId": "mt_9REmUc8r4D",
-      "name": "Evidence from the Past",
-      "before": [
-        "Wineburg historical thinking framework",
-        "Historical Thinking in the Elementary Years (ERIC)"
-      ],
-      "after": [
-        "Answer \"How do we know?\" about a past event by naming a kind of evidence (an object, building, picture, document, or story)",
-        "Sort objects or pictures into things from long ago and things from today, and explain the clues",
-        "Explain that people learn about the past from things that survived or were left behind"
-      ]
-    },
-    {
       "topicId": "mt_Lu4H4mbsqO",
       "name": "Evidence Versus Interpretation",
       "before": [
@@ -172,19 +133,6 @@
         "Explain why people in a past time might have thought a practice was normal, using what life was like then",
         "Describe how a past action looks different when judged by today's values and by the values of its own time",
         "Avoid calling people in the past \"stupid\" or \"bad\" without first considering the beliefs and knowledge of their time"
-      ]
-    },
-    {
-      "topicId": "mt_mvXufozy2s",
-      "name": "Asking for Help",
-      "before": [
-        "Hattie visible learning",
-        "self-regulated learning research"
-      ],
-      "after": [
-        "Try a task on their own before asking for help",
-        "Ask for help when still stuck, saying what they tried and where they got stuck",
-        "Ask for help calmly instead of giving up or getting upset"
       ]
     },
     {
@@ -227,32 +175,6 @@
       ]
     },
     {
-      "topicId": "mt_TDUpy57QVM",
-      "name": "Learning from Mistakes",
-      "before": [
-        "error analysis research",
-        "Hattie feedback effect size"
-      ],
-      "after": [
-        "Look back at a wrong answer and explain what went wrong",
-        "Tell whether a mistake came from misunderstanding, missing a step, or carelessness",
-        "Correct the mistake and say what they will do differently next time"
-      ]
-    },
-    {
-      "topicId": "mt_v5yDTWEiyQ",
-      "name": "Reflecting After Learning",
-      "before": [
-        "Kolb reflective learning cycle",
-        "Hattie & Timperley feedback model"
-      ],
-      "after": [
-        "After finishing a project or topic, describe what helped them learn most",
-        "Name something that was confusing and what they did about it",
-        "Say one thing they would do differently next time and why"
-      ]
-    },
-    {
       "topicId": "mt_LE7nFEwS12",
       "name": "Thinking Before Starting",
       "before": [
@@ -290,20 +212,6 @@
         "Explain that they can feel angry, scared, or jealous without having to act on it right away",
         "Describe something they could do while having a strong feeling instead of hitting, yelling, or grabbing",
         "Use a calming step, such as taking a breath or walking away, before acting on a strong feeling"
-      ]
-    },
-    {
-      "topicId": "mt_69hFD2NgGe",
-      "name": "Naming Your Feelings",
-      "before": [
-        "emotional literacy research",
-        "Fostering Emotional Literacy in Young Children (HeadStart.gov)",
-        "emotion vocabulary development 4-11 years (PMC)"
-      ],
-      "after": [
-        "Name the feeling they are having (e.g., happy, sad, angry, scared, excited, frustrated)",
-        "Match feeling words to faces, pictures, or story characters",
-        "Say how their body feels with a strong emotion (e.g., \"My tummy feels tight when I'm nervous\")"
       ]
     },
     {
@@ -384,5 +292,6 @@
         "Point to the observation that supports an interpretation"
       ]
     }
-  ]
+  ],
+  "migratedToUpstream": "d0e6832"
 }

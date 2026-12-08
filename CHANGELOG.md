@@ -4,6 +4,26 @@ All notable changes to the Marble Skill Taxonomy dataset are documented here.
 Dataset releases are versioned independently of the taxonomy `version` field
 (the underlying taxonomy is `v1`).
 
+## [us-0.2.0] — 2026-12-07 (Socratic Foundry Map)
+
+Synced to upstream [Marble Skill Taxonomy](https://github.com/withmarbleapp/os-taxonomy) commit `d0e6832` (post-Wave 5 taxonomy audit) and re-applied/upgraded the US adaptation pipeline.
+
+### Added
+- **Upstream taxonomy expansion**: 1,810 micro-topics (+341 new, 121 retired/merged), 3,796 prerequisite edges, 12 subjects (adding Geography, Art & Design, Performing Arts, Français, plus major Computing, History, Life Skills, PSD, English, and Science expansions), and `progression[]` bands on 17 multi-stage topics.
+- **`data/teaching-research.json`**: 1,790 teaching-research records (98.9% topic coverage) with pedagogy, common misconceptions, portable hands-on activities, diagnostic prompts, error patterns, and sources — US-localized across learner-facing prose while keeping `sources` and `reviewNotes` verbatim and `topicFileSha256` synchronized.
+- **`data/curriculum-alignments.json`**: 5,318 scoped jurisdiction/framework alignment contexts across 21 curricula (8,721 standards, 12,566 links), including mirrored US Common Core contexts for all custom K–6 links.
+- **Stronger validation (`scripts/validate.mjs`)**: added DAG cycle detection, zero backwards hard-edge enforcement, orphaned-cluster detection, `progression[]` checks, alignment projection consistency checks, `teaching-research.json` referential/hash checks, and byte-count verification.
+- Updated `PROVENANCE.md` with ACARA v9 (CC BY 4.0), Ontario, NCERT/CBSE, and teaching-research attribution notices.
+
+### Changed
+- **Graph health**: eliminated all 8 backwards hard edges and 7 orphaned Science clusters inherited from v1.
+- **US grade assignment (`scripts/americanize.mjs`)**: prefers US jurisdiction age contexts from `curriculum-alignments.json` when present before falling back to topic age ranges and widening to linked Common Core / NGSS K–5 standards; also localizes `progression[]` and `teaching-research.json` prose.
+- **Expanded US spelling & rules**: `adaptation/us/spelling.json` expanded from 183 → 325 terms; `adaptation/us/rules.mjs` handles `2x20p` notation, Year 10–13 / KS4–5, and flags Australian/Canadian regional examples in `adaptation/us/review-needed.md`.
+- **Migrated US links & evidence rewrites**:
+  - `adaptation/us/links/ccss-math.json`: remapped 49 retired/merged topic IDs via upstream retirement ledgers; combined K–6 CCSS-M coverage increased to **232 / 234** (309 / 503 overall).
+  - `adaptation/us/links/ccss-ela.json`: remapped 3 merged topic IDs and restored 4 standards dropped during upstream consolidation onto canonical topics, preserving **528 / 565** K–6 CCSS ELA coverage (613 / 1,028 overall).
+  - `adaptation/us/evidence-rewrites.json`: trimmed 7 topics upstream already fixed with observable criteria, retaining 22 active rewrites.
+
 ## [us-0.1.0] — 2026-10-19 (Socratic Foundry Map)
 
 US adaptation of Marble Skill Taxonomy v1.

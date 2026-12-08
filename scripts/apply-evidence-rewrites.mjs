@@ -7,13 +7,14 @@
  * and, in each topic's `evidence`, swaps the `before` lines (citations) for the
  * `after` lines (observable criteria), placed where the first `before` line was.
  * A topic that already has every `after` line and no `before` line is left
- * alone, so the script is safe to re-run. Refreshes manifest checksums.
+ * alone, so the script is safe to re-run. Refreshes manifest checksums and
+ * teaching-research.json's topicFileSha256 binding.
  *
  *   node scripts/apply-evidence-rewrites.mjs
  */
 
 import { createHash } from 'node:crypto';
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -21,6 +22,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = resolve(ROOT, 'data');
 const load = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const save = (p, obj) => writeFileSync(p, JSON.stringify(obj, null, 2) + '\n');
+const sha256Of = (buf) => createHash('sha256').update(buf).digest('hex');
 
 const topicsFile = resolve(DATA, 'topics.json');
 const topics = load(topicsFile);
@@ -45,11 +47,26 @@ for (const { topicId, before, after } of rewrites) {
 }
 save(topicsFile, topics);
 
+const topicsSha = sha256Of(readFileSync(topicsFile));
+const researchFile = resolve(DATA, 'teaching-research.json');
+if (existsSync(researchFile)) {
+  const research = load(researchFile);
+  if (research.topicFileSha256 !== topicsSha) {
+    research.topicFileSha256 = topicsSha;
+    save(researchFile, research);
+  }
+}
+
 const manifestFile = resolve(DATA, 'manifest.json');
 const manifest = load(manifestFile);
+if (manifest.teachingResearch && existsSync(researchFile)) {
+  manifest.teachingResearch.topicFileSha256 = topicsSha;
+}
 for (const name of Object.keys(manifest.files)) {
-  const buf = readFileSync(resolve(DATA, name));
-  manifest.files[name] = { bytes: buf.length, sha256: createHash('sha256').update(buf).digest('hex') };
+  const filePath = resolve(DATA, name);
+  if (!existsSync(filePath)) continue;
+  const buf = readFileSync(filePath);
+  manifest.files[name] = { bytes: buf.length, sha256: sha256Of(buf) };
 }
 save(manifestFile, manifest);
 console.log(`rewrote evidence on ${changed} topics (${rewrites.length} in file)`);

@@ -5,8 +5,43 @@
   "method": "Each K-6 CCSS ELA standard (RF, RL, RI, W, SL and L strands, including the grade 6 Speaking & Listening standards stored under CCSS.ELA-Literacy.SL.6.*) with no linked topic was checked at the leaf level (sub-standards where they exist) against English topics starting in grades PK-6. Links only where the topic's description and evidence clearly cover part (partial) or all (full) of the standard text in curriculum-standards.json. Notes, keyed by the standard's grade, explain partial links. `unlinked` lists standards left without a topic and why.",
   "links": [
     {
+      "topicId": "mt__CMXZiPfTV",
+      "name": "Reading Inflectional Endings",
+      "standards": [
+        {
+          "key": "ccss-ela:RF.1.3.f",
+          "alignment": "full"
+        }
+      ],
+      "notes": {}
+    },
+    {
+      "topicId": "mt__KHQttMde3",
+      "name": "Blending Sounds to Read Words",
+      "standards": [
+        {
+          "key": "ccss-ela:RF.1.2.b",
+          "alignment": "partial"
+        }
+      ],
+      "notes": {
+        "1": "Oral blending of individual sounds, practised while decoding; RF.1.2.b is the purely oral version including consonant blends"
+      }
+    },
+    {
+      "topicId": "mt__MDiDU9Vck",
+      "name": "Writing to inform",
+      "standards": [
+        {
+          "key": "ccss-ela:W.K.2",
+          "alignment": "full"
+        }
+      ],
+      "notes": {}
+    },
+    {
       "topicId": "mt_-DuXzMVVXQ",
-      "name": "Paraphrasing What You Hear",
+      "name": "Paraphrasing & Summarising Spoken and Media Presentations",
       "standards": [
         {
           "key": "ccss-ela:SL.3.2",
@@ -122,6 +157,40 @@
       "notes": {}
     },
     {
+      "topicId": "mt_aFvsj35QzC",
+      "name": "Main Topic of Informational Texts",
+      "standards": [
+        {
+          "key": "ccss-ela:RI.1.3",
+          "alignment": "full"
+        },
+        {
+          "key": "ccss-ela:RI.K.2",
+          "alignment": "full"
+        },
+        {
+          "key": "ccss-ela:RI.K.3",
+          "alignment": "full"
+        }
+      ],
+      "notes": {
+        "1": "Restored after upstream retired mt_VEwM7ClYYE; topic explicitly covers describing connections between two individuals, events, ideas, or pieces of information (alongside RI.K.3)"
+      }
+    },
+    {
+      "topicId": "mt_BhYJZUsErp",
+      "name": "Segmenting words into sounds",
+      "standards": [
+        {
+          "key": "ccss-ela:RF.1.2.d",
+          "alignment": "full"
+        }
+      ],
+      "notes": {
+        "1": "Segmenting spoken single-syllable words into phonemes"
+      }
+    },
+    {
       "topicId": "mt_BLzNxSSdWu",
       "name": "Writing Character & Dialogue",
       "standards": [
@@ -151,19 +220,6 @@
       }
     },
     {
-      "topicId": "mt_BhYJZUsErp",
-      "name": "Segmenting words into sounds",
-      "standards": [
-        {
-          "key": "ccss-ela:RF.1.2.d",
-          "alignment": "full"
-        }
-      ],
-      "notes": {
-        "1": "Segmenting spoken single-syllable words into phonemes"
-      }
-    },
-    {
       "topicId": "mt_Cc-QHVo747",
       "name": "Drawing Conclusions from Discussion",
       "standards": [
@@ -178,6 +234,30 @@
       ],
       "notes": {
         "6": "Reviewing key ideas and synthesizing multiple viewpoints from a discussion"
+      }
+    },
+    {
+      "topicId": "mt_cU3LcEVkBQ",
+      "name": "Expanded noun phrases",
+      "standards": [
+        {
+          "key": "ccss-ela:L.1.1f",
+          "alignment": "full"
+        }
+      ],
+      "notes": {}
+    },
+    {
+      "topicId": "mt_dmFnJzxKwz",
+      "name": "Using and Evaluating Textual Evidence",
+      "standards": [
+        {
+          "key": "ccss-ela:W.6.9",
+          "alignment": "partial"
+        }
+      ],
+      "notes": {
+        "6": "Citing textual evidence in written responses to support analysis; reflection and research uses are not covered"
       }
     },
     {
@@ -215,6 +295,40 @@
       }
     },
     {
+      "topicId": "mt_enj1sMcfOT",
+      "name": "Past, Present and Progressive Tense",
+      "standards": [
+        {
+          "key": "ccss-ela:L.1.1e",
+          "alignment": "partial"
+        }
+      ],
+      "notes": {
+        "1": "Past and present tense; future tense is taught in Simple Past, Present and Future (grade 3)"
+      }
+    },
+    {
+      "topicId": "mt_f8n4txtLej",
+      "name": "Asking Questions",
+      "standards": [
+        {
+          "key": "ccss-ela:SL.1.1.c",
+          "alignment": "full"
+        },
+        {
+          "key": "ccss-ela:SL.2.1.c",
+          "alignment": "full"
+        },
+        {
+          "key": "ccss-ela:SL.3.1.c",
+          "alignment": "partial"
+        }
+      ],
+      "notes": {
+        "3": "Asking questions to check understanding"
+      }
+    },
+    {
       "topicId": "mt_FW9_8F52bw",
       "name": "Short Research Projects",
       "standards": [
@@ -243,11 +357,28 @@
       }
     },
     {
-      "topicId": "mt_H0ajATAlus",
-      "name": "Morals in Fables, Folktales and Myths",
+      "topicId": "mt_gMSFymQlrW",
+      "name": "Evaluating Arguments in Non-Fiction",
       "standards": [
         {
-          "key": "ccss-ela:RL.3.2",
+          "key": "ccss-ela:W.6.9.b",
+          "alignment": "partial"
+        }
+      ],
+      "notes": {
+        "6": "The grade 6 reading skill W.6.9.b applies (tracing and evaluating claims); writing about it is not explicit"
+      }
+    },
+    {
+      "topicId": "mt_hp2qJ-QRBn",
+      "name": "Basic Informational Writing",
+      "standards": [
+        {
+          "key": "ccss-ela:W.1.2",
+          "alignment": "full"
+        },
+        {
+          "key": "ccss-ela:W.2.2",
           "alignment": "full"
         }
       ],
@@ -255,7 +386,7 @@
     },
     {
       "topicId": "mt_II6iw4BmJI",
-      "name": "Analyzing Text Structure",
+      "name": "Analysing Text Structure",
       "standards": [
         {
           "key": "ccss-ela:RI.6.3",
@@ -267,11 +398,24 @@
       }
     },
     {
-      "topicId": "mt_KIG5FQI5fC",
-      "name": "Irregular past tense verbs",
+      "topicId": "mt_iodbOOmEQs",
+      "name": "Evaluating a Speaker's Argument",
       "standards": [
         {
-          "key": "ccss-ela:L.2.1d",
+          "key": "ccss-ela:CCSS.ELA-Literacy.SL.6.3",
+          "alignment": "full"
+        }
+      ],
+      "notes": {
+        "6": "Identifying a speaker's claims and evaluating whether reasons and evidence support them"
+      }
+    },
+    {
+      "topicId": "mt_j351evNNnB",
+      "name": "Adjectives vs adverbs",
+      "standards": [
+        {
+          "key": "ccss-ela:L.2.1e",
           "alignment": "full"
         }
       ],
@@ -293,6 +437,17 @@
       "notes": {
         "6": "Integrating visual or quantitative information with the words of a text; same skill as RI.4.7, now continued to grade 6"
       }
+    },
+    {
+      "topicId": "mt_KIG5FQI5fC",
+      "name": "Irregular past tense verbs",
+      "standards": [
+        {
+          "key": "ccss-ela:L.2.1d",
+          "alignment": "full"
+        }
+      ],
+      "notes": {}
     },
     {
       "topicId": "mt_KmPZ5diLEP",
@@ -332,6 +487,98 @@
       "notes": {}
     },
     {
+      "topicId": "mt_mB7DVai-Uf",
+      "name": "Listening and responding",
+      "standards": [
+        {
+          "key": "ccss-ela:SL.K.1.a",
+          "alignment": "full"
+        },
+        {
+          "key": "ccss-ela:SL.1.1.a",
+          "alignment": "full"
+        },
+        {
+          "key": "ccss-ela:SL.2.1.a",
+          "alignment": "full"
+        },
+        {
+          "key": "ccss-ela:SL.3.1.b",
+          "alignment": "full"
+        },
+        {
+          "key": "ccss-ela:SL.5.1.b",
+          "alignment": "partial"
+        }
+      ],
+      "notes": {
+        "5": "Following discussion rules; carrying out assigned roles is not covered"
+      }
+    },
+    {
+      "topicId": "mt_mKAZTqItRG",
+      "name": "Apostrophes: Contraction and Possession",
+      "standards": [
+        {
+          "key": "ccss-ela:L.1.1b",
+          "alignment": "partial"
+        },
+        {
+          "key": "ccss-ela:L.2.2c",
+          "alignment": "full"
+        }
+      ],
+      "notes": {
+        "1": "Possessive nouns",
+        "2": "Possessive apostrophes; contractions are in Apostrophes: Contraction and Possession"
+      }
+    },
+    {
+      "topicId": "mt_mLPEMpYb_R",
+      "name": "Listening to Texts Read Aloud",
+      "standards": [
+        {
+          "key": "ccss-ela:SL.2.2",
+          "alignment": "partial"
+        }
+      ],
+      "notes": {
+        "2": "Discussing key details of texts read aloud; information presented through other media is not covered"
+      }
+    },
+    {
+      "topicId": "mt_nDAcXoPa0c",
+      "name": "Simple Stories with Beginning and Ending",
+      "standards": [
+        {
+          "key": "ccss-ela:W.K.3",
+          "alignment": "full"
+        },
+        {
+          "key": "ccss-ela:W.1.3",
+          "alignment": "full"
+        }
+      ],
+      "notes": {}
+    },
+    {
+      "topicId": "mt_nYU6x2E2T8",
+      "name": "Sharing and Publishing Your Writing",
+      "standards": [
+        {
+          "key": "ccss-ela:W.1.6",
+          "alignment": "full"
+        },
+        {
+          "key": "ccss-ela:W.6.6",
+          "alignment": "partial"
+        }
+      ],
+      "notes": {
+        "6": "Producing and publishing with digital tools; the three-page keyboarding requirement and online collaboration are not covered"
+      }
+    },
+    {
       "topicId": "mt_Of-WsrRQ8B",
       "name": "Simple Past, Present and Future",
       "standards": [
@@ -343,11 +590,33 @@
       "notes": {}
     },
     {
+      "topicId": "mt_of2GggtxFl",
+      "name": "Spaces Between Words",
+      "standards": [
+        {
+          "key": "ccss-ela:RF.K.1.c",
+          "alignment": "full"
+        }
+      ],
+      "notes": {}
+    },
+    {
       "topicId": "mt_OltpfaX7l6",
       "name": "Why the author wrote it",
       "standards": [
         {
           "key": "ccss-ela:RI.3.6",
+          "alignment": "full"
+        }
+      ],
+      "notes": {}
+    },
+    {
+      "topicId": "mt_pis4novXWQ",
+      "name": "Independent Revising and Editing",
+      "standards": [
+        {
+          "key": "ccss-ela:W.2.5",
           "alignment": "full"
         }
       ],
@@ -384,6 +653,19 @@
       }
     },
     {
+      "topicId": "mt_Qcsl1Z1x0l",
+      "name": "Research & Source Evaluation",
+      "standards": [
+        {
+          "key": "ccss-ela:W.6.1.b",
+          "alignment": "partial"
+        }
+      ],
+      "notes": {
+        "6": "Assessing credibility of sources used as evidence"
+      }
+    },
+    {
       "topicId": "mt_QCWWmDMYZR",
       "name": "Main Topic & Key Details",
       "standards": [
@@ -397,19 +679,6 @@
         }
       ],
       "notes": {}
-    },
-    {
-      "topicId": "mt_Qcsl1Z1x0l",
-      "name": "Research & Source Evaluation",
-      "standards": [
-        {
-          "key": "ccss-ela:W.6.1.b",
-          "alignment": "partial"
-        }
-      ],
-      "notes": {
-        "6": "Assessing credibility of sources used as evidence"
-      }
     },
     {
       "topicId": "mt_Qxyikkkzam",
@@ -465,409 +734,8 @@
       "notes": {}
     },
     {
-      "topicId": "mt_V-ldQp56bF",
-      "name": "Reading with Expression and Accuracy",
-      "standards": [
-        {
-          "key": "ccss-ela:RF.5.4.b",
-          "alignment": "full"
-        },
-        {
-          "key": "ccss-ela:RF.5.4.a",
-          "alignment": "partial"
-        },
-        {
-          "key": "ccss-ela:RL.5.10",
-          "alignment": "partial"
-        },
-        {
-          "key": "ccss-ela:RI.5.10",
-          "alignment": "partial"
-        }
-      ],
-      "notes": {
-        "5": "Same fluency expectations as RF.4.4, already linked. RL/RI.5.10 linked partially for consistency with the existing RL.4.10/RI.4.10 links: the topic covers reading grade-level text accurately, not the grades 4-5 text-complexity band"
-      }
-    },
-    {
-      "topicId": "mt_VtqvUORa8K",
-      "name": "Multimedia Presentations",
-      "standards": [
-        {
-          "key": "ccss-ela:CCSS.ELA-Literacy.SL.6.5",
-          "alignment": "full"
-        }
-      ],
-      "notes": {}
-    },
-    {
-      "topicId": "mt_WKxX-b86Vr",
-      "name": "Structured Opinion Writing",
-      "standards": [
-        {
-          "key": "ccss-ela:W.2.1",
-          "alignment": "full"
-        }
-      ],
-      "notes": {}
-    },
-    {
-      "topicId": "mt_WZnwITSWr8",
-      "name": "Vocabulary Strategies",
-      "standards": [
-        {
-          "key": "ccss-ela:L.6.4d",
-          "alignment": "full"
-        },
-        {
-          "key": "ccss-ela:L.6.4c",
-          "alignment": "partial"
-        }
-      ],
-      "notes": {
-        "6": "Verifying an inferred meaning in a dictionary; finding pronunciation and part of speech (L.6.4c) are not named"
-      }
-    },
-    {
-      "topicId": "mt_X1L9DoUwjF",
-      "name": "Comparatives & Superlatives",
-      "standards": [
-        {
-          "key": "ccss-ela:L.3.1g",
-          "alignment": "full"
-        }
-      ],
-      "notes": {}
-    },
-    {
-      "topicId": "mt_YKkCM63fSC",
-      "name": "Reading High-Frequency Words by Sight",
-      "standards": [
-        {
-          "key": "ccss-ela:RF.K.3.c",
-          "alignment": "full"
-        },
-        {
-          "key": "ccss-ela:RF.1.3.g",
-          "alignment": "full"
-        }
-      ],
-      "notes": {}
-    },
-    {
-      "topicId": "mt_Z3G_97fnha",
-      "name": "Apostrophes for possession",
-      "standards": [
-        {
-          "key": "ccss-ela:L.1.1b",
-          "alignment": "partial"
-        },
-        {
-          "key": "ccss-ela:L.2.2c",
-          "alignment": "partial"
-        }
-      ],
-      "notes": {
-        "1": "Possessive nouns",
-        "2": "Possessive apostrophes; contractions are in Apostrophes: Contraction and Possession"
-      }
-    },
-    {
-      "topicId": "mt_ZBMcX2oRor",
-      "name": "Reciting Poetry",
-      "standards": [
-        {
-          "key": "ccss-ela:SL.K.5",
-          "alignment": "full"
-        }
-      ],
-      "notes": {
-        "K": "Adding a drawing or visual display to an oral description, as already linked for SL.1.5"
-      }
-    },
-    {
-      "topicId": "mt_ZhUuT__i2H",
-      "name": "Non-Fiction Text Features",
-      "standards": [
-        {
-          "key": "ccss-ela:L.2.4e",
-          "alignment": "partial"
-        }
-      ],
-      "notes": {
-        "2": "Knowing what a glossary is for"
-      }
-    },
-    {
-      "topicId": "mt__CMXZiPfTV",
-      "name": "Reading Inflectional Endings",
-      "standards": [
-        {
-          "key": "ccss-ela:RF.1.3.f",
-          "alignment": "full"
-        }
-      ],
-      "notes": {}
-    },
-    {
-      "topicId": "mt__KHQttMde3",
-      "name": "Blending Sounds to Read Words",
-      "standards": [
-        {
-          "key": "ccss-ela:RF.1.2.b",
-          "alignment": "partial"
-        }
-      ],
-      "notes": {
-        "1": "Oral blending of individual sounds, practised while decoding; RF.1.2.b is the purely oral version including consonant blends"
-      }
-    },
-    {
-      "topicId": "mt__MDiDU9Vck",
-      "name": "Writing to inform",
-      "standards": [
-        {
-          "key": "ccss-ela:W.K.2",
-          "alignment": "full"
-        }
-      ],
-      "notes": {}
-    },
-    {
-      "topicId": "mt_aFvsj35QzC",
-      "name": "Main Topic of Informational Texts",
-      "standards": [
-        {
-          "key": "ccss-ela:RI.K.2",
-          "alignment": "full"
-        },
-        {
-          "key": "ccss-ela:RI.K.3",
-          "alignment": "full"
-        }
-      ],
-      "notes": {}
-    },
-    {
-      "topicId": "mt_cU3LcEVkBQ",
-      "name": "Expanded noun phrases",
-      "standards": [
-        {
-          "key": "ccss-ela:L.1.1f",
-          "alignment": "full"
-        }
-      ],
-      "notes": {}
-    },
-    {
-      "topicId": "mt_dmFnJzxKwz",
-      "name": "Using and Evaluating Textual Evidence",
-      "standards": [
-        {
-          "key": "ccss-ela:W.6.9",
-          "alignment": "partial"
-        }
-      ],
-      "notes": {
-        "6": "Citing textual evidence in written responses to support analysis; reflection and research uses are not covered"
-      }
-    },
-    {
-      "topicId": "mt_enj1sMcfOT",
-      "name": "Past, Present and Progressive Tense",
-      "standards": [
-        {
-          "key": "ccss-ela:L.1.1e",
-          "alignment": "partial"
-        }
-      ],
-      "notes": {
-        "1": "Past and present tense; future tense is taught in Simple Past, Present and Future (grade 3)"
-      }
-    },
-    {
-      "topicId": "mt_f8n4txtLej",
-      "name": "Asking Questions",
-      "standards": [
-        {
-          "key": "ccss-ela:SL.1.1.c",
-          "alignment": "full"
-        },
-        {
-          "key": "ccss-ela:SL.2.1.c",
-          "alignment": "full"
-        },
-        {
-          "key": "ccss-ela:SL.3.1.c",
-          "alignment": "partial"
-        }
-      ],
-      "notes": {
-        "3": "Asking questions to check understanding"
-      }
-    },
-    {
-      "topicId": "mt_gMSFymQlrW",
-      "name": "Evaluating Arguments in Non-Fiction",
-      "standards": [
-        {
-          "key": "ccss-ela:W.6.9.b",
-          "alignment": "partial"
-        }
-      ],
-      "notes": {
-        "6": "The grade 6 reading skill W.6.9.b applies (tracing and evaluating claims); writing about it is not explicit"
-      }
-    },
-    {
-      "topicId": "mt_hp2qJ-QRBn",
-      "name": "Basic Informational Writing",
-      "standards": [
-        {
-          "key": "ccss-ela:W.1.2",
-          "alignment": "full"
-        },
-        {
-          "key": "ccss-ela:W.2.2",
-          "alignment": "full"
-        }
-      ],
-      "notes": {}
-    },
-    {
-      "topicId": "mt_j351evNNnB",
-      "name": "Adjectives vs adverbs",
-      "standards": [
-        {
-          "key": "ccss-ela:L.2.1e",
-          "alignment": "full"
-        }
-      ],
-      "notes": {}
-    },
-    {
-      "topicId": "mt_mB7DVai-Uf",
-      "name": "Listening and responding",
-      "standards": [
-        {
-          "key": "ccss-ela:SL.K.1.a",
-          "alignment": "full"
-        },
-        {
-          "key": "ccss-ela:SL.1.1.a",
-          "alignment": "full"
-        },
-        {
-          "key": "ccss-ela:SL.2.1.a",
-          "alignment": "full"
-        },
-        {
-          "key": "ccss-ela:SL.3.1.b",
-          "alignment": "full"
-        },
-        {
-          "key": "ccss-ela:SL.5.1.b",
-          "alignment": "partial"
-        }
-      ],
-      "notes": {
-        "5": "Following discussion rules; carrying out assigned roles is not covered"
-      }
-    },
-    {
-      "topicId": "mt_mKAZTqItRG",
-      "name": "Apostrophes: Contraction and Possession",
-      "standards": [
-        {
-          "key": "ccss-ela:L.2.2c",
-          "alignment": "full"
-        }
-      ],
-      "notes": {}
-    },
-    {
-      "topicId": "mt_mLPEMpYb_R",
-      "name": "Listening to Texts Read Aloud",
-      "standards": [
-        {
-          "key": "ccss-ela:SL.2.2",
-          "alignment": "partial"
-        }
-      ],
-      "notes": {
-        "2": "Discussing key details of texts read aloud; information presented through other media is not covered"
-      }
-    },
-    {
-      "topicId": "mt_nDAcXoPa0c",
-      "name": "Simple Stories with Beginning and Ending",
-      "standards": [
-        {
-          "key": "ccss-ela:W.K.3",
-          "alignment": "full"
-        },
-        {
-          "key": "ccss-ela:W.1.3",
-          "alignment": "full"
-        }
-      ],
-      "notes": {}
-    },
-    {
-      "topicId": "mt_nYU6x2E2T8",
-      "name": "Sharing and Publishing Your Writing",
-      "standards": [
-        {
-          "key": "ccss-ela:W.1.6",
-          "alignment": "full"
-        },
-        {
-          "key": "ccss-ela:W.6.6",
-          "alignment": "partial"
-        }
-      ],
-      "notes": {
-        "6": "Producing and publishing with digital tools; the three-page keyboarding requirement and online collaboration are not covered"
-      }
-    },
-    {
-      "topicId": "mt_of2GggtxFl",
-      "name": "Spaces Between Words",
-      "standards": [
-        {
-          "key": "ccss-ela:RF.K.1.c",
-          "alignment": "full"
-        }
-      ],
-      "notes": {}
-    },
-    {
-      "topicId": "mt_on7FHCDmi-",
-      "name": "Evaluating a Speaker's Argument",
-      "standards": [
-        {
-          "key": "ccss-ela:CCSS.ELA-Literacy.SL.6.3",
-          "alignment": "full"
-        }
-      ],
-      "notes": {
-        "6": "Identifying a speaker's claims and evaluating whether reasons and evidence support them"
-      }
-    },
-    {
-      "topicId": "mt_pis4novXWQ",
-      "name": "Revising and editing (age 7+)",
-      "standards": [
-        {
-          "key": "ccss-ela:W.2.5",
-          "alignment": "full"
-        }
-      ],
-      "notes": {}
-    },
-    {
       "topicId": "mt_sXRHr7tfS5",
-      "name": "Engaging Listeners and Valuing Viewpoints",
+      "name": "Valuing Viewpoints in Discussion",
       "standards": [
         {
           "key": "ccss-ela:SL.2.1.b",
@@ -903,6 +771,17 @@
       "notes": {}
     },
     {
+      "topicId": "mt_ujwtRoYJ34",
+      "name": "Structural terminology",
+      "standards": [
+        {
+          "key": "ccss-ela:RL.3.5",
+          "alignment": "full"
+        }
+      ],
+      "notes": {}
+    },
+    {
       "topicId": "mt_uM6q_KBWKy",
       "name": "Capitals for Names, Days and I",
       "standards": [
@@ -916,15 +795,38 @@
       }
     },
     {
-      "topicId": "mt_ujwtRoYJ34",
-      "name": "Structural terminology",
+      "topicId": "mt_V-ldQp56bF",
+      "name": "Reading with Expression and Accuracy",
       "standards": [
         {
-          "key": "ccss-ela:RL.3.5",
+          "key": "ccss-ela:RF.5.4.a",
+          "alignment": "partial"
+        },
+        {
+          "key": "ccss-ela:RF.5.4.b",
           "alignment": "full"
+        },
+        {
+          "key": "ccss-ela:RI.2.10",
+          "alignment": "partial"
+        },
+        {
+          "key": "ccss-ela:RI.5.10",
+          "alignment": "partial"
+        },
+        {
+          "key": "ccss-ela:RL.2.10",
+          "alignment": "partial"
+        },
+        {
+          "key": "ccss-ela:RL.5.10",
+          "alignment": "partial"
         }
       ],
-      "notes": {}
+      "notes": {
+        "2": "Restored after upstream retired mt_VEwM7ClYYE; matches existing RI/RL 4.10 and 5.10 links on this grade 1-5 fluency topic",
+        "5": "Same fluency expectations as RF.4.4, already linked. RL/RI.5.10 linked partially for consistency with the existing RL.4.10/RI.4.10 links: the topic covers reading grade-level text accurately, not the grades 4-5 text-complexity band"
+      }
     },
     {
       "topicId": "mt_v33BwiyRnd",
@@ -933,9 +835,30 @@
         {
           "key": "ccss-ela:RL.2.2",
           "alignment": "full"
+        },
+        {
+          "key": "ccss-ela:RL.3.2",
+          "alignment": "full"
         }
       ],
       "notes": {}
+    },
+    {
+      "topicId": "mt_VtqvUORa8K",
+      "name": "Multimedia Presentations",
+      "standards": [
+        {
+          "key": "ccss-ela:CCSS.ELA-Literacy.SL.6.5",
+          "alignment": "full"
+        },
+        {
+          "key": "ccss-ela:SL.4.5",
+          "alignment": "full"
+        }
+      ],
+      "notes": {
+        "4": "Restored after upstream moved SL.4.5 off Reciting Poetry; pairs with SL.5.5 and SL.6.5 on this multimedia presentation topic"
+      }
     },
     {
       "topicId": "mt_w4wKFP3jud",
@@ -964,6 +887,17 @@
       "notes": {
         "6": "Tracing how a central idea develops through key details"
       }
+    },
+    {
+      "topicId": "mt_WKxX-b86Vr",
+      "name": "Structured Opinion Writing",
+      "standards": [
+        {
+          "key": "ccss-ela:W.2.1",
+          "alignment": "full"
+        }
+      ],
+      "notes": {}
     },
     {
       "topicId": "mt_wwdRhPyz6s",
@@ -1007,6 +941,23 @@
       }
     },
     {
+      "topicId": "mt_WZnwITSWr8",
+      "name": "Vocabulary Strategies",
+      "standards": [
+        {
+          "key": "ccss-ela:L.6.4d",
+          "alignment": "full"
+        },
+        {
+          "key": "ccss-ela:L.6.4c",
+          "alignment": "partial"
+        }
+      ],
+      "notes": {
+        "6": "Verifying an inferred meaning in a dictionary; finding pronunciation and part of speech (L.6.4c) are not named"
+      }
+    },
+    {
       "topicId": "mt_x_Lg4RASVU",
       "name": "Greek and Latin Roots for Word Meaning",
       "standards": [
@@ -1018,6 +969,17 @@
       "notes": {
         "5": "Covers the morphology (roots and affixes) part of decoding unfamiliar multisyllabic words; letter-sound and syllabication strategies are taught at grades 1-3"
       }
+    },
+    {
+      "topicId": "mt_X1L9DoUwjF",
+      "name": "Comparatives & Superlatives",
+      "standards": [
+        {
+          "key": "ccss-ela:L.3.1g",
+          "alignment": "full"
+        }
+      ],
+      "notes": {}
     },
     {
       "topicId": "mt_xjl6AEhnjk",
@@ -1043,6 +1005,21 @@
       "notes": {
         "2": "Compares characters' points of view but does not include reading dialogue aloud in different voices (RL.2.6); compares versions of the same story but not specifically by authors from different cultures (RL.2.9)"
       }
+    },
+    {
+      "topicId": "mt_YKkCM63fSC",
+      "name": "Reading High-Frequency Words by Sight",
+      "standards": [
+        {
+          "key": "ccss-ela:RF.K.3.c",
+          "alignment": "full"
+        },
+        {
+          "key": "ccss-ela:RF.1.3.g",
+          "alignment": "full"
+        }
+      ],
+      "notes": {}
     },
     {
       "topicId": "mt_yrMniCJu_S",
@@ -1081,6 +1058,19 @@
       "notes": {}
     },
     {
+      "topicId": "mt_ZBMcX2oRor",
+      "name": "Reciting Poetry Aloud",
+      "standards": [
+        {
+          "key": "ccss-ela:SL.K.5",
+          "alignment": "full"
+        }
+      ],
+      "notes": {
+        "K": "Adding a drawing or visual display to an oral description, as already linked for SL.1.5"
+      }
+    },
+    {
       "topicId": "mt_zCUIJLdK_s",
       "name": "Developed Informational and Explanatory Writing",
       "standards": [
@@ -1103,6 +1093,19 @@
       ],
       "notes": {
         "6": "Transitions (W.6.2.c) are in Cohesion and Transitions Across Writing; formal style (W.6.2.e) is partly in Standard English"
+      }
+    },
+    {
+      "topicId": "mt_ZhUuT__i2H",
+      "name": "Non-Fiction Text Features",
+      "standards": [
+        {
+          "key": "ccss-ela:L.2.4e",
+          "alignment": "partial"
+        }
+      ],
+      "notes": {
+        "2": "Knowing what a glossary is for"
       }
     }
   ],
@@ -1131,5 +1134,6 @@
       "key": "ccss-ela:W.5.10",
       "note": "No topic models writing routinely over extended and short time frames. W.6.10 is linked partially to Writing Across Genres for its range of purposes and audiences; no grade 5 topic covers even that part."
     }
-  ]
+  ],
+  "migratedToUpstream": "d0e6832"
 }
